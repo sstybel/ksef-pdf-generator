@@ -84,8 +84,3 @@ type FormatType = 'blob' | 'base64';
 type FormatTypeResult = Blob | string;
 
 
-
-
-
-
-

@@ -37,7 +37,7 @@ export function generateFA3(invoice: Faktura, additionalData: AdditionalDataType
     ...generateWatermark(additionalData?.watermark),
     version: '1.7',
     subset: 'PDF/A-3',
-    tagged: true,    
+    tagged: true,
     content: [
       ...generateNaglowek(invoice.Fa, additionalData, invoice.Zalacznik),
       generateDaneFaKorygowanej(invoice.Fa),
@@ -73,10 +73,5 @@ export function generateFA3(invoice: Faktura, additionalData: AdditionalDataType
 
   return pdfMake.createPdf(docDefinition);
 }
-
-
-
-
-
 
 

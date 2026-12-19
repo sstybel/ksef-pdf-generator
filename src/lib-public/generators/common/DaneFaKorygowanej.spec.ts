@@ -90,8 +90,3 @@ describe('generateDaneFaKorygowanej', () => {
   });
 });
 
-
-
-
-
-

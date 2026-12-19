@@ -2,6 +2,21 @@
 
 <a href="https://github.com/sstybel/ksef-pdf-generator/releases/latest"><img alt="Static Badge" src="https://img.shields.io/badge/download-red?style=for-the-badge&label=stable&color=%23FF0000&link=https%3A%2F%2Fgithub.com%2Fsstybel%2Fksef-pdf-generator%2Freleases%2Flatest"></a> ![GitHub Release](https://img.shields.io/github/v/release/sstybel/ksef-pdf-generator?sort=date&display_name=release&style=for-the-badge&logo=github&label=release&link=https%3A%2F%2Fgithub.com%2Fsstybel%2Fksef-pdf-generator) ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/sstybel/ksef-pdf-generator/total?style=for-the-badge&logo=github&link=https%3A%2F%2Fgithub.com%2Fsstybel%2Fksef-pdf-generator)
 
+### [1.15.0]
+---
+In version [**1.15.0 releases**](https://github.com/sstybel/ksef-pdf-generator/releases/tag/1.15.0), includes bug fixes and updates to the code based on version [**1.1.54**](https://github.com/CIRFMF/ksef-pdf-generator/releases/tag/1.1.54) from the fork **https://github.com/CIRFMF/ksef-pdf-generator** ([**@CIRF**](https://github.com/CIRFMF)). Full list of changes:
+
+**Added**
+* Added the ability to read data from the **KSeF status file** using the [**KSeF XML Download**](https://github.com/sstybel/ksef-xml-download) application (Download Invoices and UPO files from the National e-Invoice System - KSeF) and support for converting both invoices and UPO confirmations.
+
+**Updated**
+* The JSON translation files have been removed.
+* The non-clickable payment link has been fixed.
+* The display of the payment description has been fixed.
+* The versions of Vite and Vitest have been updated.
+* Node.js has been updated to version **v26.15.1**.
+* The build version has been updated from **node18** to **node22**.
+
 ### [1.12.0]
 ---
 In version [**1.12.0 releases**](https://github.com/sstybel/ksef-pdf-generator/releases/tag/1.12.0), includes bug fixes and updates to the code based on version [**1.1.48**](https://github.com/CIRFMF/ksef-pdf-generator/releases/tag/1.1.48) from the fork **https://github.com/CIRFMF/ksef-pdf-generator** ([**@CIRF**](https://github.com/CIRFMF)). Full list of changes:

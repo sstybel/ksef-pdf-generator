@@ -379,6 +379,8 @@ export const pl = {
       vatGroupMemberRecipient: 'Członek grupy VAT - odbiorca',
     },
   },
+  noData: 'Brak danych',
+  generatorName: ' KSeF PDF Generator',
   invoice: {
     additionalInformation: {
       additionalDescription: 'Dodatkowy opis',
@@ -653,6 +655,9 @@ export const pl = {
       paymentMethod2: 'Forma płatności: ',
       paymentMethod3: 'Forma zapłaty: ',
       transfer: 'Przelew',
+      quantity: 'Ilość',
+      unit: 'Jednostka',
+      initEvent: 'Zdarzenie początkowe',
     },
     qr1: {
       description:

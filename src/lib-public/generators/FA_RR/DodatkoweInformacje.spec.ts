@@ -59,8 +59,3 @@ describe(generateDodatkoweInformacje.name, () => {
 });
 
 
-
-
-
-
-

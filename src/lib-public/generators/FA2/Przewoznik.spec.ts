@@ -168,8 +168,3 @@ describe(generatePrzewoznik.name, () => {
 });
 
 
-
-
-
-
-

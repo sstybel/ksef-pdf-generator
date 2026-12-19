@@ -44,8 +44,3 @@ describe(generatePodmiotUpowazniony.name, () => {
 });
 
 
-
-
-
-
-

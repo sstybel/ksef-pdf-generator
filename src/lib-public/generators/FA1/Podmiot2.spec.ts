@@ -68,8 +68,3 @@ describe('generatePodmiot2', () => {
 });
 
 
-
-
-
-
-

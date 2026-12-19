@@ -50,8 +50,3 @@ describe(generateInvoiceHeader.name, () => {
 });
 
 
-
-
-
-
-

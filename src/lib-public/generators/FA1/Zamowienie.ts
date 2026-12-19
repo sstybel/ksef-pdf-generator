@@ -181,8 +181,3 @@ export function generateZamowienie(
   ];
 }
 
-
-
-
-
-

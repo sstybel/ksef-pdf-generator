@@ -52,8 +52,3 @@ describe(generateInvoiceDescription.name, () => {
 });
 
 
-
-
-
-
-

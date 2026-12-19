@@ -37,8 +37,3 @@ export function generatePodmiotUpowaznionyDaneKontaktowe(
 }
 
 
-
-
-
-
-

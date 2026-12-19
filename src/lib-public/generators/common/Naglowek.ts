@@ -99,8 +99,3 @@ export function generateNaglowek(
 }
 
 
-
-
-
-
-

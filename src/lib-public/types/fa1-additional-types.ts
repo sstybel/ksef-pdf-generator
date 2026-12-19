@@ -26,8 +26,3 @@ export interface TerminPlatnosciContent {
 }
 
 
-
-
-
-
-

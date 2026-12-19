@@ -47,8 +47,3 @@ describe('generateDodatkoweInformacje', () => {
 });
 
 
-
-
-
-
-

@@ -127,8 +127,3 @@ describe('generateAdnotacje - additional coverage', () => {
 });
 
 
-
-
-
-
-

@@ -100,8 +100,3 @@ describe('generateRozliczenie', (): void => {
 });
 
 
-
-
-
-
-

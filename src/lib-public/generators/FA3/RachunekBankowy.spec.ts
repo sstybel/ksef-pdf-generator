@@ -250,8 +250,3 @@ describe(generujRachunekBankowy.name, () => {
   });
 });
 
-
-
-
-
-

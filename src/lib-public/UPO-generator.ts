@@ -39,9 +39,3 @@ export function generatePDFUPO(upo: Upo, additionalData?: Pick<AdditionalDataTyp
   return pdfMake.createPdf(docDefinition);
 }
 
-
-
-
-
-
-

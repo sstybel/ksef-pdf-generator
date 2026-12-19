@@ -36,8 +36,3 @@ describe(generateFooter.name, () => {
 });
 
 
-
-
-
-
-

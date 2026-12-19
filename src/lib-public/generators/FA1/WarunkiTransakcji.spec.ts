@@ -544,8 +544,3 @@ describe(generateWarunkiTransakcji.name, () => {
 });
 
 
-
-
-
-
-

@@ -49,8 +49,3 @@ describe('generateDaneKontaktowe', () => {
 });
 
 
-
-
-
-
-

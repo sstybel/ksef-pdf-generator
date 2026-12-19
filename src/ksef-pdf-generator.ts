@@ -24,48 +24,14 @@ import SHA256 from "crypto-js/sha256";
 import os from 'node:os';
 import i18next from 'i18next';
 
-interface ksefSeller {
-  nip: string;
-  name: string;
-}
-interface ksefBuyer {
-  identifier: {
-    type: string;
-    value: string;
-  };
-  name: string;
+interface ksefStateElements {
+  ksefAction: string;
+  SubjectType: string;
+  xmlFilePath: string;
 }
 
-interface ksefFormCode {
-  systemCode: string;
-  schemaVersion: string;
-  value: string;
-}
-
-interface ksefSubject {
-  ksefNumber: string;
-  invoiceNumber: string;
-  issueDate: string;
-  invoicingDate: string;
-  acquisitionDate: string;
-  permanentStorageDate: string;
-  seller: ksefSeller;
-  buyer: ksefBuyer;
-  netAmount: number
-  grossAmount: number
-  vatAmount: number
-  currency: string;
-  invoicingMode: string;
-  invoiceType: string;
-  formCode: ksefFormCode;
-  isSelfInvoicing: boolean;
-  hasAttachment: boolean;
-  invoiceHash: string;
-  qrCode: string;
-  fileName: string;
-}
-interface ksefSubjects {
-  subjects: ksefSubject[];
+interface ksefState {
+  StateElement: ksefStateElements;
 }
 
 let is_e = false;
@@ -287,20 +253,18 @@ ${str_copyright}
       process.exit(1);
     }
 
-    let ksefData: ksefSubjects = JSON.parse(jsonState);
+    let ksefData: ksefState = JSON.parse(jsonState);
 
-    for (const dataSubjects in ksefData) {
-      const dataSubject = ksefData[dataSubjects as keyof ksefSubjects];
-      for (const data of dataSubject) {
-        const xmlFilePath = data.fileName;
-        const xmlInvDate = data.invoicingDate;
-        const xmlInvStor = data.permanentStorageDate;
-        const dictCMLKSeF = {file: xmlFilePath, dateInv: xmlInvDate, dateInvStor: xmlInvStor};
-        inputFiles.push(dictCMLKSeF);
-        inputFile = '';
-        if (is_e) { sh_e = '📄 '; }
-        if (!is_q) console.log(`${sh_e}Added XML file from state: ${xmlFilePath}`);
-      }
+    for (const dataStateElements in ksefData) {
+      const dataElement = ksefData[dataStateElements as keyof ksefState];
+      const xmlFilePath = dataElement.xmlFilePath;
+      const xmlInvDate = new Date();
+      const xmlInvStor = new Date();
+      const dictCMLKSeF = {file: xmlFilePath, dateInv: xmlInvDate, dateInvStor: xmlInvStor};
+      inputFiles.push(dictCMLKSeF);
+      inputFile = '';
+      if (is_e) { sh_e = '📄 '; }
+      if (!is_q) console.log(`${sh_e}Added XML file from state: ${xmlFilePath}`);
     }
   } else {
     if (inputFiles.length === 0 && inputFile != '') {

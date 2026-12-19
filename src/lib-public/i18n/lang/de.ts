@@ -364,6 +364,8 @@ export const de = {
       vatGroupMemberRecipient: 'Mitglied einer Mehrwertsteuergruppe – Empfänger'
     }
   },
+  noData: 'Keine Daten verfügbar',
+  generatorName: ' KSeF PDF Generator',
   invoice: {
     additionalInformation: {
       additionalDescription: 'Zusätzliche Beschreibung',
@@ -629,7 +631,10 @@ export const de = {
       paymentMethod: 'Zahlungsart',
       paymentMethod2: 'Zahlungsart: ',
       paymentMethod3: 'Zahlungsform: ',
-      transfer: 'Überweisung'
+      transfer: 'Überweisung',
+      quantity: 'Menge',
+      unit: 'Einheit',
+      initEvent: 'Auslösendes Ereignis'
     },
     qr1: {
       description: 'Code nicht scanbar? Klicken Sie den Verifizierungslink und fahren Sie mit der Rechnungsverifizierung fort!',

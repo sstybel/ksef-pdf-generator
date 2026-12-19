@@ -116,8 +116,3 @@ describe(generatePodmioty.name, () => {
 });
 
 
-
-
-
-
-

@@ -78,8 +78,3 @@ describe(generatePodmiotUpowaznionyDaneKontaktowe.name, () => {
 });
 
 
-
-
-
-
-

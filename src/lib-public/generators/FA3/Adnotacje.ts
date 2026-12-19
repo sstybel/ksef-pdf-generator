@@ -276,8 +276,3 @@ function addToColumn(
 }
 
 
-
-
-
-
-

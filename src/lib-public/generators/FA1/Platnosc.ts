@@ -35,7 +35,7 @@ export function generatePlatnosc(platnosc: Platnosc | undefined): Content {
     zaplataCzesciowaHeader.push({
       name: 'TerminPlatnosciOpis',
       title: i18n.t('invoice.payment.paymentDescription'),
-      format: FormatTyp.Date,
+      format: FormatTyp.Default,
     });
   }
 
@@ -154,10 +154,5 @@ export function generatePlatnosc(platnosc: Platnosc | undefined): Content {
   }
   return table;
 }
-
-
-
-
-
 
 

@@ -12,8 +12,3 @@ export interface Podmiot3DaneIdentyfikacyjne {
 }
 
 
-
-
-
-
-

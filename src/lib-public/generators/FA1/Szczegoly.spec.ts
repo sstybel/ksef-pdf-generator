@@ -184,8 +184,3 @@ describe(generateSzczegoly.name, () => {
 });
 
 
-
-
-
-
-

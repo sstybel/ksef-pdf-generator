@@ -167,8 +167,3 @@ describe(generatePodsumowanieStawekPodatkuVat.name, () => {
 });
 
 
-
-
-
-
-

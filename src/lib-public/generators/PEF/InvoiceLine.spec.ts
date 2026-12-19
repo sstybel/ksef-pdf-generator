@@ -10,8 +10,3 @@ describe(generateInvoiceLine.name, () => {
     });
 });
 
-
-
-
-
-

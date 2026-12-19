@@ -30,8 +30,3 @@ export interface DaneIdentyfikacyjneTPodmiot2Dto {
 }
 
 
-
-
-
-
-

@@ -62,8 +62,3 @@ describe(generatePlatnosc.name, () => {
 });
 
 
-
-
-
-
-

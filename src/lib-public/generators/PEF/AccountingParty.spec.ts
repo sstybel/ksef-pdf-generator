@@ -45,8 +45,3 @@ describe(generateAccountingParty.name, () => {
 });
 
 
-
-
-
-
-

@@ -119,8 +119,3 @@ describe(generatePlatnosc.name, () => {
 });
 
 
-
-
-
-
-

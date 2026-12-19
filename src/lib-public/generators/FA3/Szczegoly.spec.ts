@@ -612,8 +612,3 @@ describe(generateSzczegoly.name, () => {
 });
 
 
-
-
-
-
-

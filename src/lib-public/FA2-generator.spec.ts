@@ -93,8 +93,3 @@ describe('generateFA2', () => {
 });
 
 
-
-
-
-
-

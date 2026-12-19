@@ -169,8 +169,3 @@ describe(generateLegalMonetaryTotal.name, () => {
 });
 
 
-
-
-
-
-

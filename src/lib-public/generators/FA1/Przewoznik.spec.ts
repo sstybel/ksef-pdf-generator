@@ -34,8 +34,3 @@ describe('generatePrzewoznik', () => {
 });
 
 
-
-
-
-
-

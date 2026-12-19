@@ -368,8 +368,3 @@ describe(generateWiersze.name, () => {
 });
 
 
-
-
-
-
-

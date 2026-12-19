@@ -364,6 +364,8 @@ export const en = {
       vatGroupMemberRecipient: 'VAT group member - recipient'
     }
   },
+  noData: 'No data available',
+  generatorName: ' KSeF PDF Generator',
   invoice: {
     additionalInformation: {
       additionalDescription: 'Additional description',
@@ -629,7 +631,10 @@ export const en = {
       paymentMethod: 'Payment method',
       paymentMethod2: 'Payment method: ',
       paymentMethod3: 'Form of payment: ',
-      transfer: 'Transfer'
+      transfer: 'Transfer',
+      quantity: 'Quantity',
+      unit: 'Unit',
+      initEvent: 'Initial Event',
     },
     qr1: {
       description: 'Can\'t scan the code from the image? Click the verification link and proceed to invoice verification!',

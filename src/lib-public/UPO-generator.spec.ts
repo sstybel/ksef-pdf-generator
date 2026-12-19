@@ -3,6 +3,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { generatePDFUPO } from './UPO-generator';
 
 describe('generatePDFUPO', () => {
+  const dummyFile = new File(['dummy'], 'dummy.xml', { type: 'text/xml' });
   const dummyUpo = {
     Potwierdzenie: {
       field1: 'value1',
@@ -25,7 +26,7 @@ describe('generatePDFUPO', () => {
   });
 
   it('successfully generates a PDF blob', async () => {
-    const blob = generatePDFUPO(dummyUpo as any).getBlob();
+    const blob = generatePDFUPO(dummyFile as any).getBlob();
 
     expect(blob).toBeInstanceOf(Blob);
     const text = await new Promise<string>((resolve, reject) => {
@@ -39,15 +40,10 @@ describe('generatePDFUPO', () => {
     expect(text).toContain('pdf content');
   });
 
-  it('creates a PDF from the UPO', () => {
-    generatePDFUPO(dummyUpo as any);
-    expect(pdfMake.createPdf).toHaveBeenCalled();
+  it('calls parseXML with the input file', async () => {
+    generatePDFUPO(dummyFile as any);
+    expect(pdfMake.createPdf).toHaveBeenCalledWith(dummyFile);
   });
 });
-
-
-
-
-
 
 

@@ -246,8 +246,3 @@ describe(generujRachunekBankowy.name, () => {
   });
 });
 
-
-
-
-
-
