@@ -27,6 +27,12 @@ import i18next from 'i18next';
 interface ksefStateElements {
   ksefAction: string;
   SubjectType: string;
+  Hash: string;
+  IssueDate: string;
+  invoicingDate: string;
+  acquisitionDate: string;
+  permanentStorageDate: string;
+  invoicingMode: string;
   xmlFilePath: string;
 }
 
@@ -258,8 +264,13 @@ ${str_copyright}
     for (const dataStateElements in ksefData) {
       const dataElement = ksefData[dataStateElements as keyof ksefState];
       const xmlFilePath = dataElement.xmlFilePath;
+      const ksefAction = dataElement.ksefAction;
       const xmlInvDate = new Date();
       const xmlInvStor = new Date();
+      if (ksefAction === 'InvoiceList') {
+        const xmlInvDate = dataElement.IssueDate;
+        const xmlInvStor = dataElement.permanentStorageDate.substring(0, 10);
+      }
       const dictCMLKSeF = {file: xmlFilePath, dateInv: xmlInvDate, dateInvStor: xmlInvStor};
       inputFiles.push(dictCMLKSeF);
       inputFile = '';
@@ -473,7 +484,7 @@ ${str_copyright}
             nrKSeF: nrKSeF, 
             acDate: dataInvoiceKSeF, 
             qrCode: qrCode, 
-            qr2Code: qrCode, 
+            qr2Code: '', 
             creator: ksefCreatorStr, 
             watermark: watermark_str
           };          
